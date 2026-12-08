@@ -93,6 +93,26 @@ async function main(): Promise<void> {
   }
   console.log(`✓ 人类成员 ×${MEMBERS.length}`);
 
+  // Sandboxed release verification exercises the same archive and trigger checks as runtime.
+  // The charter only produces a dry-run in-app briefing for this fixture.
+  const archive = {
+    entity: { name: "仙女座回归工作区", operator: "隔离测试", goal: "验证平台任务与简报留痕" },
+    forbidden: ["禁止外发"],
+    dataMode: "simulated",
+    charter: { mode: "shadow", briefing: { channel: "app" } },
+  };
+  await q(
+    `INSERT INTO profiles (workspace_id, tenant_id, industry, archive, forbidden)
+     VALUES ($1,$2,'platform',$3,$4) ON CONFLICT (workspace_id) DO NOTHING`,
+    [WS_ID, TENANT_ID, JSON.stringify(archive), JSON.stringify(archive.forbidden)],
+  );
+  await q(
+    `INSERT INTO triggers (id, workspace_id, name, kind, schedule, action, enabled, created_by)
+     VALUES ($1,$2,'隔离验证简报','cron','45 8 * * *','{"beat":"daily"}',true,'MEM-001')
+     ON CONFLICT (id) DO NOTHING`,
+    [`tg-${WS_ID}-brief`, WS_ID],
+  );
+
   for (const p of presets) {
     await q(
       `INSERT INTO agents (id, workspace_id, preset_key, name, version, kind, readonly, fence_bindings, skills, status, meta)
