@@ -1,0 +1,8 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "platform-ops"
+onlyBuiltDependencies:
+  - electron-winstaller
+  - esbuild
+  - node-pty

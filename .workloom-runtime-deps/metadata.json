@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "workloom.runtime-deps/v1",
+  "product": {
+    "productId": "workroom-andromeda-orca",
+    "role": "operations-hub",
+    "repository": "geniusdapeng-collab/workroom-andromeda-orca",
+    "includePlatformOps": true
+  },
+  "npmVersion": "11.17.0",
+  "targets": [
+    {
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "platform": "darwin",
+      "arch": "x64"
+    },
+    {
+      "platform": "win32",
+      "arch": "x64"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "apps/server/package.json",
+      "sha256": "44265e91debea779e1b283ff29f40b771dcd25d513d0141c7d964e60bdf220bc"
+    },
+    {
+      "path": "apps/web/package.json",
+      "sha256": "17273b001dea29afe53c13a4f3cdd17685cea4081bde2521ab5157ec45a1081b"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8a8e02456a5c498521dc0fd0c7d047ee454a199aa382f94cacb83e26a63fbd8f"
+    },
+    {
+      "path": "packages/base/package.json",
+      "sha256": "14f84384bddf2e6833b329f441aa887ff638498fee610f30ce7537a0d547c167"
+    },
+    {
+      "path": "packages/db/package.json",
+      "sha256": "fea6bfee0ea381b1341fdfff6b31cb4b4a3f2b48329db2af610dfaa185e7d9c2"
+    },
+    {
+      "path": "packages/industry-contract/package.json",
+      "sha256": "02b574622c2cd26aa5f1fff3a94c4d45fe4900240943ec38f0c94de6a9c699d5"
+    },
+    {
+      "path": "packages/runtime/package.json",
+      "sha256": "9baceab0f88d9fd75de5690e2474dcbe1c9a6b56af74e80794a8ac2daebd349a"
+    },
+    {
+      "path": "packages/shared/package.json",
+      "sha256": "c9f5275a1929d3c576e5f484c15303c90824ad0e42ea3bfdb3432053c9ba668b"
+    },
+    {
+      "path": "platform-ops/package.json",
+      "sha256": "c4f4473ea11dba332360485bf8dcdef29988101a0c0f8b523c7fbfbaf2d01e6f"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "1b04338a0668d77c57e8b4e073f7b41e2baf638f5502e1bade346cf20e83e19b"
+    },
+    {
+      "path": "product.manifest.json",
+      "sha256": "f1d666f272e940e05aeea9290e58b78ab483cf91c60de775c502f6d74016a28f"
+    },
+    {
+      "path": "scripts/pack-nm-merge.mjs",
+      "sha256": "8e7aa9c1e7fe10e13165802f27c6162bbda9d45ae95c97841e9484e2560856ce"
+    },
+    {
+      "path": "scripts/payload-policy.mjs",
+      "sha256": "df72a2d5d782f9342c6e55ede3fe77871877c0149a97cafe8c883b0a40887e9e"
+    },
+    {
+      "path": "scripts/product-runtime.mjs",
+      "sha256": "bf8a446d4a600424b8d38189fa4cbe61a36126dc051124c71012a1ec46c439e3"
+    },
+    {
+      "path": "scripts/runtime-deps-lock.mjs",
+      "sha256": "38d5eba21ae509aec4de97000bda055ca632f0216473e1d1000eeba6b5e0a475"
+    }
+  ],
+  "manifestSha256": "e0340ff5a9ac4cb175dfe90c7af0507a3ff10bd9e77e0bd5e7ebc72443180502",
+  "packageLockSha256": "ed6a3e5359e6e74e63b7a508ffcf9ce7b4b711f85f486aae6d7692c9fb13069d"
+}

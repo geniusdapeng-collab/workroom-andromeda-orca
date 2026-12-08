@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "workroom-andromeda-orca",
+  "role": "operations-hub",
+  "displayName": "仙女座 ORCA",
+  "packageName": "workroom-andromeda",
+  "repository": "geniusdapeng-collab/workroom-andromeda-orca",
+  "defaultBundle": "platform",
+  "demoWorkspaceSlug": "platform-demo",
+  "demoMemberNo": "MEM-001",
+  "release": {
+    "appId": "com.workroom.andromeda.orca",
+    "channel": "stable",
+    "artifactPrefix": "Workroom.Andromeda",
+    "website": "apps/site"
+  },
+  "desktop": {
+    "portOffset": 520
+  },
+  "clients": {
+    "bPc": { "enabled": true, "entry": "apps/web" },
+    "bMobile": { "enabled": true, "entry": "apps/webb" },
+    "cMobile": { "enabled": true, "entry": "apps/webc" }
+  }
+}
